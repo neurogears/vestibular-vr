@@ -185,12 +185,12 @@
   <DialogSettings>
     <Visible>true</Visible>
     <Location>
-      <X>163</X>
-      <Y>782</Y>
+      <X>196</X>
+      <Y>609</Y>
     </Location>
     <Size>
-      <Width>983</Width>
-      <Height>286</Height>
+      <Width>1268</Width>
+      <Height>388</Height>
     </Size>
     <WindowState>Normal</WindowState>
     <VisualizerTypeName>Bonsai.Design.Visualizers.TableLayoutPanelVisualizer</VisualizerTypeName>
@@ -224,7 +224,7 @@
             <TimeSeriesVisualizer>
               <Capacity>640</Capacity>
               <Min>0</Min>
-              <Max>5</Max>
+              <Max>7</Max>
               <AutoScale>true</AutoScale>
             </TimeSeriesVisualizer>
           </VisualizerSettings>
@@ -300,8 +300,8 @@
           <VisualizerSettings>
             <TimeSeriesVisualizer>
               <Capacity>640</Capacity>
-              <Min>9986000</Min>
-              <Max>10004000</Max>
+              <Min>0</Min>
+              <Max>1.1</Max>
               <AutoScale>true</AutoScale>
             </TimeSeriesVisualizer>
           </VisualizerSettings>
@@ -312,8 +312,8 @@
           <VisualizerSettings>
             <TimeSeriesVisualizer>
               <Capacity>640</Capacity>
-              <Min>9986000</Min>
-              <Max>10002000</Max>
+              <Min>0</Min>
+              <Max>1.1</Max>
               <AutoScale>true</AutoScale>
             </TimeSeriesVisualizer>
           </VisualizerSettings>
@@ -351,8 +351,8 @@
         <Y>3</Y>
       </Location>
       <Size>
-        <Width>778</Width>
-        <Height>637</Height>
+        <Width>1506</Width>
+        <Height>1023</Height>
       </Size>
       <WindowState>Normal</WindowState>
     </EditorDialogSettings>
@@ -605,8 +605,8 @@
         <Y>3</Y>
       </Location>
       <Size>
-        <Width>778</Width>
-        <Height>637</Height>
+        <Width>1506</Width>
+        <Height>1023</Height>
       </Size>
       <WindowState>Normal</WindowState>
     </EditorDialogSettings>
@@ -725,8 +725,8 @@
             <Y>3</Y>
           </Location>
           <Size>
-            <Width>778</Width>
-            <Height>637</Height>
+            <Width>1506</Width>
+            <Height>1023</Height>
           </Size>
           <WindowState>Normal</WindowState>
         </EditorDialogSettings>
@@ -1065,8 +1065,8 @@
         <Y>3</Y>
       </Location>
       <Size>
-        <Width>778</Width>
-        <Height>637</Height>
+        <Width>1506</Width>
+        <Height>1023</Height>
       </Size>
       <WindowState>Normal</WindowState>
     </EditorDialogSettings>
@@ -1319,7 +1319,7 @@
         <Y>3</Y>
       </Location>
       <Size>
-        <Width>1003</Width>
+        <Width>1506</Width>
         <Height>1023</Height>
       </Size>
       <WindowState>Normal</WindowState>
@@ -1340,8 +1340,8 @@
       <DialogSettings>
         <Visible>true</Visible>
         <Location>
-          <X>895</X>
-          <Y>202</Y>
+          <X>903</X>
+          <Y>147</Y>
         </Location>
         <Size>
           <Width>336</Width>
@@ -1613,8 +1613,8 @@
         <Y>3</Y>
       </Location>
       <Size>
-        <Width>778</Width>
-        <Height>637</Height>
+        <Width>1506</Width>
+        <Height>1023</Height>
       </Size>
       <WindowState>Normal</WindowState>
     </EditorDialogSettings>
@@ -1999,7 +1999,7 @@
         <Y>3</Y>
       </Location>
       <Size>
-        <Width>1003</Width>
+        <Width>1506</Width>
         <Height>1023</Height>
       </Size>
       <WindowState>Normal</WindowState>
@@ -2020,8 +2020,8 @@
       <DialogSettings>
         <Visible>true</Visible>
         <Location>
-          <X>1216</X>
-          <Y>201</Y>
+          <X>1212</X>
+          <Y>121</Y>
         </Location>
         <Size>
           <Width>336</Width>
@@ -2761,8 +2761,8 @@
         <Y>3</Y>
       </Location>
       <Size>
-        <Width>778</Width>
-        <Height>637</Height>
+        <Width>1506</Width>
+        <Height>1023</Height>
       </Size>
       <WindowState>Normal</WindowState>
     </EditorDialogSettings>
@@ -3531,7 +3531,7 @@
         <Y>3</Y>
       </Location>
       <Size>
-        <Width>1003</Width>
+        <Width>968</Width>
         <Height>1023</Height>
       </Size>
       <WindowState>Normal</WindowState>
@@ -4490,8 +4490,8 @@
     <VisualizerSettings>
       <TimeSeriesVisualizer>
         <Capacity>640</Capacity>
-        <Min>20</Min>
-        <Max>100</Max>
+        <Min>0</Min>
+        <Max>90</Max>
         <AutoScale>true</AutoScale>
       </TimeSeriesVisualizer>
     </VisualizerSettings>
@@ -4523,8 +4523,8 @@
     <VisualizerSettings>
       <TimeSeriesVisualizer>
         <Capacity>640</Capacity>
-        <Min>-200</Min>
-        <Max>300</Max>
+        <Min>-500</Min>
+        <Max>0</Max>
         <AutoScale>true</AutoScale>
       </TimeSeriesVisualizer>
     </VisualizerSettings>
@@ -4544,7 +4544,7 @@
     <VisualizerSettings>
       <TimeSeriesVisualizer>
         <Capacity>640</Capacity>
-        <Min>-800</Min>
+        <Min>-100</Min>
         <Max>800</Max>
         <AutoScale>true</AutoScale>
       </TimeSeriesVisualizer>

@@ -41,11 +41,11 @@ blocks: [
       haltTime: 2,
       haltGain: 0
     },
-    totalRuntime: 900,
+    totalRuntime: 600,
     flowYToVisualGain: 0,
     flowYToMotorGain: -8000,
     flowYToRunGain: 1,
-    runThresholdDecay: -0.1,
+    runThresholdDecay: -0.2,
     playbackToMotorGain: 0,
     flowSmoothing: 20,
     haltProbability: 0

@@ -1,0 +1,114 @@
+%YAML 1.1
+---
+# yaml-language-server: $schema=schema.json
+#
+# Cohort 10 session settings (SessionSettings_1904-01-01T00-00-00.jsonl), test version:
+# haltProbability 0.8 and short runtimes (60 s, 90 s); Cohort 10 used 0.4 and 900 s.
+# stimulus.type 2 = "cloud" (schema enum: grating, texture, cloud).
+
+metadata:
+  animalId: plimbo
+  rootPath: D:/TrialLogicTestData/
+  gitPath: ""
+  runGain: 1
+
+motorSettings:
+  homingSpeed: 1000
+  nominalPulseInterval: 200
+  initialPulseInterval: 200
+  pulseStepInterval: 2
+  pulsePeriod: 10
+
+cameraSettings:
+  cameraFrequency1: 100
+  cameraFrequency2: 100
+  cameraExposure1: 5000
+  cameraExposure2: 5000
+  cameraGain1: 1
+  cameraGain2: 1
+
+blocks: [
+  # Motor stops during the halt; cloud driven by flowY.
+  # Effective gains (x blockGainModifier 0.0008): motor -6.4, visual 0.0256, run 0.0008.
+  &DrumWithMorotHalt
+  {
+    alias: DrumWithMorotHalt,
+    playbackFilePath: "C:/Users/ONIX/Desktop/playback_file_b3m3_4.csv",
+    stimulus: {
+      type: "cloud",
+      spatialFrequency: 0.1,
+      textureName: training_cloud_1,
+      offset1: 0,
+      offset2: 0,
+      extent1: 360,
+      extent2: 0
+    },
+    haltProtocol: {
+      minumumDelay: 0,
+      randomDelay: 0,
+      haltTime: 2,
+      haltGain: 1,
+      haltMotorGain: 0
+    },
+    haltProbability: 0.4,
+    totalRuntime: 900,
+    runThreshold: 100,
+    decayTimestep: 0.1,
+    runThresholdDecay: -0.2,
+    blockGainModifier: 0.0008,
+    flowXToVisualGain: 0,
+    flowYToVisualGain: 32,
+    rotaryToVisualGain: 0,
+    playbackToVisualGain: 0,
+    flowXToMotorGain: 0,
+    flowYToMotorGain: -8000,
+    playbackToMotorGain: 0,
+    flowXToRunGain: 0,
+    flowYToRunGain: 1,
+    playbackToRunGain: 0,
+    flowSmoothing: 20,
+    initialMotorMovementDelta: 1,
+    initialVisualMovementDelta: 0
+  },
+    # Motor keeps running during the halt; cloud driven by the encoder.
+  &DrumWithReverseHalt
+  {
+    alias: DrumWithReverseHalt,
+    playbackFilePath: "C:/Users/ONIX/Desktop/playback_file_b3m3_4.csv",
+    stimulus: {
+      type: "cloud",
+      spatialFrequency: 57.6,
+      textureName: training_cloud_1,
+      offset1: 0,
+      offset2: 0,
+      extent1: 360,
+      extent2: 0
+    },
+    haltProtocol: {
+      minumumDelay: 0,
+      randomDelay: 0,
+      haltTime: 2,
+      haltGain: 1,
+      haltMotorGain: 1
+    },
+    haltProbability: 0.4,
+    totalRuntime: 900,
+    runThreshold: 100,
+    decayTimestep: 0.1,
+    runThresholdDecay: -0.2,
+    blockGainModifier: 1,
+    flowXToVisualGain: 0,
+    flowYToVisualGain: 0,
+    rotaryToVisualGain: -0.61475,
+    playbackToVisualGain: 0,
+    flowXToMotorGain: 0,
+    flowYToMotorGain: -6.4,
+    playbackToMotorGain: 0,
+    flowXToRunGain: 0,
+    flowYToRunGain: 0.0008,
+    playbackToRunGain: 0,
+    flowSmoothing: 20,
+    initialMotorMovementDelta: 1,
+    initialVisualMovementDelta: 0
+  }
+]
