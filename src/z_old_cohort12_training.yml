@@ -4,7 +4,7 @@
 
 metadata:
   animalId: plimbo
-  rootPath: D:/TrialLogicTestData/Cohort_Leonidas/TEST/
+  rootPath: D:/TrialLogicTestData/Cohort_Leonidas/Training_day6/
   gitPath: C:/Users/neurogears/source/repos/vestibular-vr
   runGain: 0.0008
 
@@ -40,7 +40,7 @@ blocks: [
       haltTime: 2,
       haltGain: 0
     },
-    totalRuntime: 60,
+    totalRuntime: 900,
     flowYToVisualGain: 0,
     flowYToMotorGain: -12000,
     flowYToRunGain: 1,
@@ -92,7 +92,7 @@ blocks: [
       haltTime: 2,
       haltGain: 0
     },
-    totalRuntime: 60,
+    totalRuntime: 720,
     flowYToVisualGain: 0,
     flowYToMotorGain: -12000,
     flowYToRunGain: 1,

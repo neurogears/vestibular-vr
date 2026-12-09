@@ -2,9 +2,15 @@
 ---
 # yaml-language-server: $schema=schema.json
 
+# Test version of cohort12_training_injection.yml, for Main_Cohort12_injection_v4.bonsai (9 Dec 2026).
+# Same four blocks, but blocks 1 and 3 last 30 s: 30 s, injection, 30 s, 30 s still.
+# Injection block: screens black, platform turns to 40 degrees clockwise from home and holds;
+# it ends with Shift+I (or by itself after 30 min, the totalRuntime of that block).
+# The workflow recognises the injection block by its alias, which must stay "injection".
+
 metadata:
   animalId: plimbo
-  rootPath: D:/TrialLogicTestData/Cohort_Leonidas/GAIN_TEST/
+  rootPath: D:/TrialLogicTestData/Cohort_Leonidas/TEST/
   gitPath: C:/Users/neurogears/source/repos/vestibular-vr
   runGain: 0.0008
 
@@ -24,7 +30,7 @@ cameraSettings:
 
 blocks: [
   {
-    alias: gain_8000,
+    alias: pre_injection,
     playbackFilePath: "C:/Users/ONIX/Desktop/playback_file_b3m3_4.csv",
     stimulus: {
       type: "cloud",
@@ -40,33 +46,7 @@ blocks: [
       haltTime: 2,
       haltGain: 0
     },
-    totalRuntime: 240,
-    flowYToVisualGain: 0,
-    flowYToMotorGain: -8000,
-    flowYToRunGain: 1,
-    runThresholdDecay: -0.1,
-    playbackToMotorGain: 0,
-    flowSmoothing: 20,
-    haltProbability: 0
-   },
-  {
-    alias: gain_12000,
-    playbackFilePath: "C:/Users/ONIX/Desktop/playback_file_b3m3_4.csv",
-    stimulus: {
-      type: "cloud",
-      textureName: training_cloud_1,
-      offset1: 0,
-      offset2: 0,
-      extent1: 360,
-      extent2: 0
-    },
-    haltProtocol: {
-      minumumDelay: 0.1,
-      randomDelay: 1.5,
-      haltTime: 2,
-      haltGain: 0
-    },
-    totalRuntime: 240,
+    totalRuntime: 30,
     flowYToVisualGain: 0,
     flowYToMotorGain: -12000,
     flowYToRunGain: 1,
@@ -76,7 +56,7 @@ blocks: [
     haltProbability: 0
    },
   {
-    alias: gain_16000,
+    alias: injection,
     playbackFilePath: "C:/Users/ONIX/Desktop/playback_file_b3m3_4.csv",
     stimulus: {
       type: "cloud",
@@ -92,9 +72,9 @@ blocks: [
       haltTime: 2,
       haltGain: 0
     },
-    totalRuntime: 240,
+    totalRuntime: 1800,
     flowYToVisualGain: 0,
-    flowYToMotorGain: -16000,
+    flowYToMotorGain: 0,
     flowYToRunGain: 1,
     runThresholdDecay: -0.1,
     playbackToMotorGain: 0,
@@ -102,7 +82,7 @@ blocks: [
     haltProbability: 0
    },
   {
-    alias: gain_20000,
+    alias: post_injection,
     playbackFilePath: "C:/Users/ONIX/Desktop/playback_file_b3m3_4.csv",
     stimulus: {
       type: "cloud",
@@ -118,9 +98,9 @@ blocks: [
       haltTime: 2,
       haltGain: 0
     },
-    totalRuntime: 240,
+    totalRuntime: 30,
     flowYToVisualGain: 0,
-    flowYToMotorGain: -20000,
+    flowYToMotorGain: -12000,
     flowYToRunGain: 1,
     runThresholdDecay: -0.1,
     playbackToMotorGain: 0,
@@ -128,7 +108,7 @@ blocks: [
     haltProbability: 0
    },
   {
-    alias: gain_24000,
+    alias: end_still,
     playbackFilePath: "C:/Users/ONIX/Desktop/playback_file_b3m3_4.csv",
     stimulus: {
       type: "cloud",
@@ -144,9 +124,9 @@ blocks: [
       haltTime: 2,
       haltGain: 0
     },
-    totalRuntime: 240,
+    totalRuntime: 30,
     flowYToVisualGain: 0,
-    flowYToMotorGain: -24000,
+    flowYToMotorGain: 0,
     flowYToRunGain: 1,
     runThresholdDecay: -0.1,
     playbackToMotorGain: 0,
