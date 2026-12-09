@@ -4822,7 +4822,7 @@
               </PropertyMappings>
             </Expression>
             <Expression xsi:type="IncludeWorkflow" Path="Aeon.Acquisition:LogController.bonsai">
-              <Path>D:\Cohort12</Path>
+              <Path>D:\Cohort1</Path>
               <ChunkSize>1</ChunkSize>
             </Expression>
             <Expression xsi:type="MemberSelector">
