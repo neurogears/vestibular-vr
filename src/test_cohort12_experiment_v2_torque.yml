@@ -1,0 +1,159 @@
+%YAML 1.1
+---
+# yaml-language-server: $schema=schema.json
+
+# Head-torque test copy (10 Dec 2026) of test_cohort12_experiment_v2.yml for Main_Cohort12_experiment_v2_torque.bonsai.
+# Only change: rootPath D:/TESTs/.
+
+# Test version of cohort12_experiment_v2.yml: same settings, blocks 1 and 3 last 2 min.
+# For Main_Cohort12_experiment_v2.bonsai (9 Dec 2026).
+# Blocks: 2 min, injection, 2 min.
+# Mismatches in blocks 1 and 3: 2 s, probability 0.4, visual only. The workflow picks 0xVF-MM or
+# 2xVF-MM at random each time and logs it as "0xVF-MM" or "2xVF-MM" in the events (plus the
+# halt gain, 1 or -1). 0xVF-MM is when rotaryToVisualGain x halt gain is positive.
+# No mismatch (noMM): photodiode square 50% grey for 2 s. After every trigger the next one can come
+# only 8 s later (2 s event + 6 s pause, set in the workflow).
+# Gains are written as in the Cohort 11 mismatch files (runGain 1), so rotaryToVisualGain
+# 0.61475 stays valid. Ball to platform is 5 to 1 as in training (-9.6 = 0.0008 x -12000).
+# Injection block: screens black, platform turns to 40 degrees clockwise from home and holds;
+# no triggers; it ends with Shift+I only (totalRuntime is 24 h).
+# The workflow recognises the injection block by its alias, which must stay "injection".
+
+metadata:
+  animalId: plimbo
+  rootPath: D:/TESTs/
+  gitPath: C:/Users/neurogears/source/repos/vestibular-vr
+  runGain: 1
+
+motorSettings:
+  nominalPulseInterval: 200
+  initialPulseInterval: 200
+  pulseStepInterval: 2
+  pulsePeriod: 10
+
+cameraSettings:
+  cameraFrequency1: 100
+  cameraFrequency2: 100
+  cameraExposure1: 5000
+  cameraExposure2: 5000
+  cameraGain1: 1
+  cameraGain2: 1
+
+blocks: [
+  {
+    alias: pre_injection,
+    playbackFilePath: "C:/Users/ONIX/Desktop/playback_file_b3m3_4.csv",
+    stimulus: {
+      type: "cloud",
+      spatialFrequency: 57.6,
+      textureName: training_cloud_1,
+      offset1: 0,
+      offset2: 0,
+      extent1: 360,
+      extent2: 0
+    },
+    haltProtocol: {
+      minumumDelay: 0,
+      randomDelay: 0,
+      haltTime: 2,
+      haltGain: 1,
+      haltMotorGain: 1
+    },
+    haltProbability: 0.4,
+    totalRuntime: 120,
+    runThreshold: 100,
+    decayTimestep: 0.1,
+    runThresholdDecay: -0.2,
+    blockGainModifier: 1,
+    flowXToVisualGain: 0,
+    flowYToVisualGain: 0,
+    rotaryToVisualGain: 0.61475,
+    playbackToVisualGain: 0,
+    flowXToMotorGain: 0,
+    flowYToMotorGain: -9.6,
+    playbackToMotorGain: 0,
+    flowXToRunGain: 0,
+    flowYToRunGain: 0.0008,
+    playbackToRunGain: 0,
+    flowSmoothing: 20,
+    initialMotorMovementDelta: 1,
+    initialVisualMovementDelta: 0
+  },
+  {
+    alias: injection,
+    playbackFilePath: "C:/Users/ONIX/Desktop/playback_file_b3m3_4.csv",
+    stimulus: {
+      type: "cloud",
+      textureName: training_cloud_1,
+      offset1: 0,
+      offset2: 0,
+      extent1: 360,
+      extent2: 0
+    },
+    haltProtocol: {
+      minumumDelay: 0,
+      randomDelay: 0,
+      haltTime: 2,
+      haltGain: 0,
+      haltMotorGain: 1
+    },
+    haltProbability: 0,
+    totalRuntime: 86400,
+    runThreshold: 100,
+    decayTimestep: 0.1,
+    runThresholdDecay: -0.2,
+    blockGainModifier: 1,
+    flowXToVisualGain: 0,
+    flowYToVisualGain: 0,
+    rotaryToVisualGain: 0,
+    playbackToVisualGain: 0,
+    flowXToMotorGain: 0,
+    flowYToMotorGain: 0,
+    playbackToMotorGain: 0,
+    flowXToRunGain: 0,
+    flowYToRunGain: 0,
+    playbackToRunGain: 0,
+    flowSmoothing: 20,
+    initialMotorMovementDelta: 1,
+    initialVisualMovementDelta: 0
+  },
+  {
+    alias: post_injection,
+    playbackFilePath: "C:/Users/ONIX/Desktop/playback_file_b3m3_4.csv",
+    stimulus: {
+      type: "cloud",
+      spatialFrequency: 57.6,
+      textureName: training_cloud_1,
+      offset1: 0,
+      offset2: 0,
+      extent1: 360,
+      extent2: 0
+    },
+    haltProtocol: {
+      minumumDelay: 0,
+      randomDelay: 0,
+      haltTime: 2,
+      haltGain: 1,
+      haltMotorGain: 1
+    },
+    haltProbability: 0.4,
+    totalRuntime: 120,
+    runThreshold: 100,
+    decayTimestep: 0.1,
+    runThresholdDecay: -0.2,
+    blockGainModifier: 1,
+    flowXToVisualGain: 0,
+    flowYToVisualGain: 0,
+    rotaryToVisualGain: 0.61475,
+    playbackToVisualGain: 0,
+    flowXToMotorGain: 0,
+    flowYToMotorGain: -9.6,
+    playbackToMotorGain: 0,
+    flowXToRunGain: 0,
+    flowYToRunGain: 0.0008,
+    playbackToRunGain: 0,
+    flowSmoothing: 20,
+    initialMotorMovementDelta: 1,
+    initialVisualMovementDelta: 0
+  }
+]
